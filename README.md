@@ -5,9 +5,9 @@
 
 ### 🙋‍♂️ About Me
 
-- 🎓 University student — operating systems, computer networks, electronic circuits
+- 🎓 Electrical & Computer Engineering student
 - 🔭 Building **ZAFAR ARENA** — a tournament platform for PUBG Mobile & eFootball players in Uzbekistan
-- 🌱 Learning cybersecurity
+- 🛡️ Aspiring cybersecurity specialist
 - 💬 Ask me about Next.js, NestJS, Prisma and Telegram bots
 
 ### 🌐 Socials
