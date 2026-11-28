@@ -12,6 +12,10 @@
 
 ### 🌐 Socials
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-professor--my.github.io-A3E635?style=for-the-badge&logo=githubpages&logoColor=black)](https://professor-my.github.io/muhammad_yusuf/)
+[![Telegram](https://img.shields.io/badge/Telegram-%40nyctophilemyyy-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/nyctophilemyyy)
+[![Instagram](https://img.shields.io/badge/Instagram-nyctophilebroo-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/nyctophilebroo)
+[![Email](https://img.shields.io/badge/Email-Outlook-0078D4?style=for-the-badge)](mailto:muhammadyusufabdurahmonov@outlook.com)
 [![ZAFAR ARENA on Telegram](https://img.shields.io/badge/ZAFAR_ARENA-Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zafararena)
 [![Telegram bot](https://img.shields.io/badge/%40zafararena__bot-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/zafararena_bot)
 
